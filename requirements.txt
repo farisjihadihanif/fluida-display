@@ -1,0 +1,4 @@
+fonttools
+shapely
+scikit-image
+numpy
