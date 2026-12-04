@@ -91,9 +91,15 @@ pip install -r requirements.txt
 
 # 3. Jalankan skrip generator font
 python generate_fluida_display.py
-```
 
 Setelah selesai, skrip akan menghasilkan `FluidaDisplay-Regular.otf` dan `FluidaDisplay-Regular.ttf` di direktori aktif.
+
+# 4. Buka font untuk membuka versi otf dan install font
+start .\FluidaDisplay-Regular.otf
+
+# 5. Buka font untuk membuka versi otf dan install font
+start .\FluidaDisplay-Regular.ttf
+```
 
 ---
 
